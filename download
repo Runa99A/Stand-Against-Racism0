@@ -1,0 +1,10 @@
+# Local-only files, build artifacts and credentials — never commit
+.env
+.env.*
+.dev.vars
+.wrangler/
+node_modules/
+*.zip
+*.log
+.DS_Store
+Thumbs.db

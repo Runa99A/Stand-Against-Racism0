@@ -1,0 +1,7 @@
+# Cloudflare Pages project configuration
+# Build command: none (static site, no build step)
+# Build output directory: public  (= pages_build_output_dir)
+# Production branch: main — every push to main triggers an automatic deployment
+name = "stand-against-racism"
+pages_build_output_dir = "public"
+compatibility_date = "2026-12-12"
